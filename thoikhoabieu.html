@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App Thời Khóa Biểu</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+
+th {
+    background: #007bff;
+    color: white;
+}
+
+.lesson {
+    border-radius: 8px;
+    padding: 8px;
+    color: #333;
+    font-weight: bold;
+}
+
+.math { background: #d1ecf1; }
+.literature { background: #f8d7da; }
+.english { background: #d4edda; }
+.physics { background: #fff3cd; }
+.it { background: #e2e3ff; }
+
+@media (max-width: 600px) {
+    th, td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>📘 Thời khóa biểu tuần</h1>
+
+<div class="table-wrapper">
+<table>
+    <tr>
+        <th>Tiết</th>
+        <th>Thứ 2</th>
+        <th>Thứ 3</th>
+        <th>Thứ 4</th>
+        <th>Thứ 5</th>
+        <th>Thứ 6</th>
+    </tr>
+
+    <tr>
+        <td>Tiết 1</td>
+        <td><div class="lesson math">Toán</div></td>
+        <td><div class="lesson literature">Văn</div></td>
+        <td></td>
+        <td><div class="lesson english">Anh</div></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>Tiết 2</td>
+        <td><div class="lesson physics">Lý</div></td>
+        <td></td>
+        <td><div class="lesson math">Toán</div></td>
+        <td></td>
+        <td><div class="lesson it">Tin</div></td>
+    </tr>
+
+    <tr>
+        <td>Tiết 3</td>
+        <td></td>
+        <td><div class="lesson english">Anh</div></td>
+        <td></td>
+        <td><div class="lesson literature">Văn</div></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td>Tiết 4</td>
+        <td><div class="lesson it">Tin</div></td>
+        <td></td>
+        <td><div class="lesson physics">Lý</div></td>
+        <td></td>
+        <td><div class="lesson math">Toán</div></td>
+    </tr>
+
+    <tr>
+        <td>Tiết 5</td>
+        <td></td>
+        <td><div class="lesson literature">Văn</div></td>
+        <td></td>
+        <td><div class="lesson english">Anh</div></td>
+        <td></td>
+    </tr>
+</table>
+</div>
+
+</body>
+</html>
